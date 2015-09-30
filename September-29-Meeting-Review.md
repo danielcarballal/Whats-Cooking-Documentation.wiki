@@ -1,6 +1,6 @@
 # September 29 Meeting Notes
 
-**Things that need to get done**
+## **Things that need to get done**
 
 **All:** Send information about what frameworks and technologies you anticipate using for this project to Daniel by **30-9**.
 
