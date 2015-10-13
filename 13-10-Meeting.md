@@ -20,13 +20,16 @@
 1. Daniel -- Delete User
 2. David -- Log out
 
-## Security Issues
+## Things we are scheduled to have, but not needed for demo
+
+### Security Issues
 * Warn user when they try to add a user that has already been 
 
 1. Laura -- Just work through login.php to add this. David already has the verification working, but just have the page reload until they successfully log in and show appropriate warnings.
 2. Todo-- Cleanse data before putting it into DB
 
-## Things we are scheduled to have, but not needed for demo
+* Validation
+
 * Yelp API script
 
 1. Daniel -- Hopefully we will get real data into the DB
