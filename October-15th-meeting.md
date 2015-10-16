@@ -9,7 +9,7 @@
 ## UI and other things to do for later
 * Add Restaurant/Platter Success confirmation
 
-Again, the demo requirements:
+## Again, the demo requirements:
 There are some data in the database, enough to demo the basic functionality (other requirements for this stage).
 Functionality:
 * Show how to insert records to the database
