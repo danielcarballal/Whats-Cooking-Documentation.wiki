@@ -2,7 +2,7 @@
 
 ## Implement
 * Edit (Update) - Rating implementation (Margie and David)
-- Rate 1-5 and submit
+     -Rate 1-5 and submit
 * Delete Restaurants (delete.php -> Daniel)
 
 
