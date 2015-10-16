@@ -1,4 +1,4 @@
-# Things left to do before Wednesday's presentation
+# Things left to do before demo on Wed
 
 ## Implement
 * Edit (Update) - Rating implementation (Margie and David): Rate 1-5 and submit
