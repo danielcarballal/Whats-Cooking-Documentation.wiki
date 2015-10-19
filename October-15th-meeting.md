@@ -4,7 +4,7 @@
 * Edit (Update) - Rating implementation (Margie and David): Rate 1-5 and submit
 * Delete Restaurants (delete.php -> Daniel)
 * Be able to talk about what else we plan to implement, including clear ideas for advanced functions
-* Put data in the database (either Yelp API or manually)
+* Put data in the database (manually) -> Laura
 
 ## UI and other things to do for later
 * Add Restaurant/Platter Success confirmation
