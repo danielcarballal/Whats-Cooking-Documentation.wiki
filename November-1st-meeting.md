@@ -4,7 +4,7 @@
 
 * Data visualization on tastes
 
-## Table representations:
+## Table representations/attributes
 * Restaurant: name, yelpID
 * Dish: Name, price, Avg rating, DishID
 * Rating: PersonEmail, DishID, Rating
