@@ -11,10 +11,11 @@
 * Users: SAME
 
 ## Action items:
-* Star rating and popup with additional ratings: David [http://wbotelhos.com/raty plugin for star rating or http://plugins.krajee.com/star-rating/demo bootstrap]
+* Popup with additional ratings: David 
 * PHP to add tastes to database: Daniel
 * Fix database representation: Margie
 * Yelp: Laura
+* Rating star plugin: Laura [http://wbotelhos.com/raty plugin for star rating or http://plugins.krajee.com/star-rating/demo bootstrap]
 
 ## Get this all done by Thanksgiving break
 ## Presentation: DECEMBER 6th
