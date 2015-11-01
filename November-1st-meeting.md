@@ -2,6 +2,7 @@
 * star rating puts entry in Ratings table (show average rating on dish page)
 * rate tastes (spicy, bitter)
 * Data visualization on tastes (advanced feature)
+* Suggestions based on tastes (can't happen until ratings and tastes in place)
 
 ## Table representations/attributes
 * Restaurant: name, yelpID
