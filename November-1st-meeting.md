@@ -11,7 +11,7 @@
 * Users: SAME
 
 ## Action items:
-* Star rating and popup with additional ratings: David [http://wbotelhos.com/raty plugin for star rating]
+* Star rating and popup with additional ratings: David [http://wbotelhos.com/raty plugin for star rating or http://plugins.krajee.com/star-rating/demo bootstrap]
 * PHP to add tastes to database: Daniel
 * Fix database representation: Margie
 * Yelp: Laura
