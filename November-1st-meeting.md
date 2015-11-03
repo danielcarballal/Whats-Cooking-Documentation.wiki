@@ -6,7 +6,7 @@
 
 ## Table representations/attributes
 * Restaurant: name, yelpID
-* Dish: Name, price, avgRating, DishID
+* Dish: Name, price, avgRating, DishID, numRatings
 * Rating: UserID, DishID, Rating
 * Users: SAME
 
