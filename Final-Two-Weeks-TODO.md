@@ -2,7 +2,7 @@ So our presentation is on 4-12, and we want some real data, so we should really 
 
 # Must do tasks
 
-### Fix the "Add platter" assignment. Currently new platters are given no platterId.
+### FIXED Fix the "Add platter" assignment. Currently new platters are given no platterId.
 * David, could you check on this? PlatterId's need to be primary keys, but no other restraints.
 
 ###  Fix rating system. Currently new ratings do not seem to be put into the average.
