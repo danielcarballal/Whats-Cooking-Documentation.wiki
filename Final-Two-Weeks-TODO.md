@@ -20,6 +20,9 @@ So our presentation is on 4-12, and we want some real data, so we should really 
 * Use D3 to do data viz on the palettes for each user on the profile page.
 * Margie, since you said you have used D3, try to come up with a general idea for this. I was thinking some sort of radial chart would look good, but use your best judgement.
 
+### Allow for Costs to have non-integer values.
+* Margie, you did the constraints, so could you fix this?
+
 ### Review system
 * We discussed having some way for users to leave comments on individual dishes. Should be pretty simple stuff, but will require its own file. We have the relation and everything set up, so it should be 90% front end stuff.
 * Since this is non-essential, anyone can work on it when they have finished their other stuff.
