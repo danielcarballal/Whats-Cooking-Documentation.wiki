@@ -25,6 +25,10 @@ So our presentation is on 4-12, and we want some real data, so we should really 
 
 ### Review system
 * We discussed having some way for users to leave comments on individual dishes. Should be pretty simple stuff, but will require its own file. We have the relation and everything set up, so it should be 90% front end stuff.
+
+### Fixing directions of a lot of buttons.
+* A lot of buttons go to pages that don't make sense and/or don't keep PHP parameters properly. I'll start doing this, but fix any bugs you may see.
+
 * Since this is non-essential, anyone can work on it when they have finished their other stuff.
 
 As always, let me know if you are bottlenecked by something. Good luck, and let's get this thing done!
